@@ -9,3 +9,4 @@
 
 **Meetings Sprint-2**
 * [**Team1417_sprint2_1_14‐July‐2023**](https://github.com/yashpatel1999/Team1417-Soen6011summer2023/wiki/Team1417_sprint2_1_14%E2%80%90July%E2%80%902023)
+* [**Team1417_sprint2_2_17‐July‐2023**](https://github.com/yashpatel1999/Team1417-Soen6011summer2023/wiki/Team1417_sprint2_2_17%E2%80%90July%E2%80%902023)
